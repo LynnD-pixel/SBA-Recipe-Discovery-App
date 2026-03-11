@@ -22,5 +22,45 @@ Dessert
 
 Vegetarian
 
+## Technologies Used
+
+React
+
+Vite
+
+React Router
+
+Context API
+
+Custom React Hooks
+
+LocalStorage
+
+TheMealDB API
+
+
+## Installation
+
+Clone the repository:
+
+git clone https://github.com/LynnD-pixel/SBA-Recipe-Discovery-App
+
+Navigate to the project folder:
+
+cd recipe-discovery-app
+
+Install dependencies:
+
+npm install
+
+Start the deve server:
+
+npm run dev
+
+Open the application in your browser:
+
+http://localhost:5173
+
+
 ## Reflection
 The most challenging part of this project was managing the application state across multiple pages while keeping the code organized. Making sure that favorites updated correctly across different components was also challenging. Creating a reusable useFetch custom hook was helpful. Instead of writing data fetching logic in every component, the hook centralized loading, error handling, and API requests this made the code cleaner and easier to maintain. To improve this app, I will update the css design 
