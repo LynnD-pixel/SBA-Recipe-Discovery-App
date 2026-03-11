@@ -16,16 +16,9 @@ function Home() {
       <h1>Recipe Categories</h1>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "16px" }}>
         {data.categories.map((category) => (
-          <Link
-            key={category.idCategory}
-            to={`/category/${category.strCategory}`}
-            style={{ border: "1px solid #ddd", padding: "12px", borderRadius: "8px", textDecoration: "none", color: "inherit" }}
-          >
-            <img
-              src={category.strCategoryThumb}
-              alt={category.strCategory}
-              style={{ width: "100%", borderRadius: "8px" }}
-            />
+          <Link key={category.idCategory} to={`/category/${category.strCategory}`}
+            style={{ border: "1px solid #ddd", padding: "12px", borderRadius: "8px", textDecoration: "none", color: "inherit" }}>
+            <img src={category.strCategoryThumb} alt={category.strCategory} style={{ width: "100%", borderRadius: "8px" }}/>
             <h3>{category.strCategory}</h3>
           </Link>
         ))}
