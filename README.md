@@ -1,16 +1,26 @@
-# React + Vite
+# Recipe Discovery App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React application that allows users to discover recipes using the TheMealDB API. Users can browse recipe categories, view detailed recipes, search for meals, and save their favorite recipes for quick access.
+The application demonstrates React fundamentals, including custom hooks, global state management with Context API, and client-side routing.
 
-Currently, two official plugins are available:
+## Features
+### Browse Recipe Categories
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The home page displays all available recipe categories from TheMealDB API.
 
-## React Compiler
+Each category links to a page showing recipes belonging to that category.
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+Example categories include:
 
-## Expanding the ESLint configuration
+Seafood
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Beef
+
+Chicken
+
+Dessert
+
+Vegetarian
+
+## Reflection
+The most challenging part of this project was managing the application state across multiple pages while keeping the code organized. Making sure that favorites updated correctly across different components was also challenging. Creating a reusable useFetch custom hook was helpful. Instead of writing data fetching logic in every component, the hook centralized loading, error handling, and API requests this made the code cleaner and easier to maintain. To improve this app, I will update the css design 
